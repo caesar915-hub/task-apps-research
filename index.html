@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)" />
+  <title>Modern Task Management Web Apps (2026) — Deep Research & Comparison</title>
+  <meta
+    name="description"
+    content="Deep 2026 comparison of 20 modern task management web apps evaluated on next-day rollover for undone tasks, sub-tasks, categories, laptop & mobile parity, offline support, and pricing."
+  />
+  <meta property="og:title" content="Modern Task Management Web Apps (2026) — Deep Research & Comparison" />
+  <meta
+    property="og:description"
+    content="Interactive comparison of 20 task management web apps: auto-rollover mechanics, sub-tasks, categories, laptop & mobile availability, reliability, and 2026 pricing."
+  />
+  <meta property="og:type" content="article" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>TaskApp<span class="brand-accent">Index</span></span>
+        <span class="badge badge-subtle">2026 Edition</span>
+      </a>
+      <nav class="site-nav" aria-label="Section navigation">
+        <a href="#finder">Matcher</a>
+        <a href="#top-picks">Top Picks</a>
+        <a href="#comparison">Full Matrix</a>
+        <a href="#taxonomy">Rollover Guide</a>
+        <a href="#exclusions">Exclusions</a>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle light/dark theme">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+          <span class="btn-label">Theme</span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile section navigation">
+      <a href="#finder">Matcher</a>
+      <a href="#top-picks">Top Picks</a>
+      <a href="#comparison">Full Matrix</a>
+      <a href="#taxonomy">Rollover Guide</a>
+      <a href="#exclusions">Exclusions</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span class="pill">Deep Research Report</span>
+          <span class="meta-sep">•</span>
+          <span>Updated November 2026</span>
+          <span class="meta-sep">•</span>
+          <span>25 Apps Audited</span>
+        </div>
+        <h1>Modern Task Management Web Apps:<br /><span class="gradient-text">Rollover, Sub-Tasks &amp; Cross-Platform Guide</span></h1>
+        <p class="hero-lead">
+          An independent evaluation of <strong>20 modern web apps</strong> (plus 5 notable exclusions) tested against five strict criteria:
+          <strong>rescheduling undone tasks to the next day</strong>, <strong>native sub-tasks</strong>, <strong>categories &amp; organization</strong>,
+          <strong>reliability</strong>, and <strong>seamless laptop &amp; mobile availability</strong>.
+        </p>
+
+        <div class="stats-grid" aria-label="Research highlights">
+          <div class="stat-card">
+            <div class="stat-value">20</div>
+            <div class="stat-label">Web Apps Compared</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">4</div>
+            <div class="stat-label">True Midnight Auto-Rollover</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">11</div>
+            <div class="stat-label">Include a Free Tier</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">5</div>
+            <div class="stat-label">Critical Platform Warnings</div>
+          </div>
+        </div>
+
+        <!-- Critical 2026 Lifecycle Alert -->
+        <aside class="alert-banner" role="note">
+          <div class="alert-icon" aria-hidden="true">!</div>
+          <div class="alert-content">
+            <strong>2026 Lifecycle Warning — Microsoft To Do Retiring June 30, 2027:</strong>
+            Microsoft has announced the retirement of Microsoft To Do across Web, Windows, macOS, iOS, and Android. Personal Microsoft accounts will <em>not</em> receive Microsoft Planner as a replacement—avoid starting a new long-term workflow on it.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Interactive Quick Matcher -->
+    <section id="finder" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Interactive Assistant</span>
+          <h2>Find Your Best Match in 10 Seconds</h2>
+          <p>Select your preferences below to surface the highest-fit web apps from the research dataset.</p>
+        </div>
+
+        <div class="matcher-panel">
+          <div class="matcher-controls">
+            <div class="matcher-group">
+              <label class="matcher-label">1. How should undone tasks move to tomorrow?</label>
+              <div class="segmented" data-matcher="rollover">
+                <button type="button" class="seg-btn active" data-value="auto">True Auto-Rollover</button>
+                <button type="button" class="seg-btn" data-value="oneclick">1-Click / Daily Prompt</button>
+                <button type="button" class="seg-btn" data-value="ai">AI Calendar Reschedule</button>
+              </div>
+            </div>
+
+            <div class="matcher-group">
+              <label class="matcher-label">2. Monthly budget preference?</label>
+              <div class="segmented" data-matcher="budget">
+                <button type="button" class="seg-btn active" data-value="any">Any Budget</button>
+                <button type="button" class="seg-btn" data-value="free">Free Only</button>
+                <button type="button" class="seg-btn" data-value="mid">Under $10/mo</button>
+              </div>
+            </div>
+
+            <div class="matcher-group">
+              <label class="matcher-label">3. What matters most day-to-day?</label>
+              <div class="segmented" data-matcher="priority">
+                <button type="button" class="seg-btn active" data-value="subtasks">Deep Sub-Tasks &amp; Categories</button>
+                <button type="button" class="seg-btn" data-value="mobile">Best Mobile &amp; Offline</button>
+                <button type="button" class="seg-btn" data-value="simple">Calm / Simple Daily Flow</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="matcherResults" class="matcher-results" aria-live="polite">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top Picks Shortlist -->
+    <section id="top-picks" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Curated Shortlist</span>
+          <h2>Top 6 Recommendations by Priority</h2>
+          <p>The standout web apps that best satisfy modern reliability, next-day rollover, sub-tasks, categories, and laptop + mobile use.</p>
+        </div>
+        <div id="topPicksGrid" class="picks-grid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Master Interactive Comparison Matrix -->
+    <section id="comparison" class="section section-alt">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-kicker">Full Dataset</span>
+            <h2>Master Specification &amp; Capability Matrix</h2>
+            <p>Search, filter, sort, click any app for deep-dive notes, or select up to 4 apps to compare side by side.</p>
+          </div>
+          <div class="header-tools">
+            <div class="view-switcher" role="group" aria-label="View mode">
+              <button type="button" id="viewTableBtn" class="view-btn active" aria-pressed="true">Table View</button>
+              <button type="button" id="viewCardsBtn" class="view-btn" aria-pressed="false">Card View</button>
+            </div>
+            <button type="button" id="exportCsvBtn" class="btn btn-secondary">Export CSV</button>
+          </div>
+        </div>
+
+        <!-- Filter & Search Toolbar -->
+        <div class="toolbar">
+          <div class="search-wrap">
+            <input
+              type="search"
+              id="searchInput"
+              class="search-input"
+              placeholder="Search apps, features, platforms (e.g. Linux, offline, Pomodoro, open-source)..."
+              aria-label="Search task management web apps"
+            />
+          </div>
+
+          <div class="filter-row">
+            <div class="filter-group">
+              <label for="rolloverFilter">Rollover Type</label>
+              <select id="rolloverFilter" class="select-input">
+                <option value="all">All Rollover Types</option>
+                <option value="auto">True Auto-Rollover</option>
+                <option value="ai">AI Calendar Reschedule</option>
+                <option value="prompt">1-Click / Daily Prompt</option>
+                <option value="manual">Automation / Manual Only</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="trackFilter">App Archetype</label>
+              <select id="trackFilter" class="select-input">
+                <option value="all">All Archetypes</option>
+                <option value="rollover-planner">Daily Planners &amp; Rollover</option>
+                <option value="mainstream">Mainstream Task Managers</option>
+                <option value="workspace-oss">Workspaces, Indie &amp; Open-Source</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="sortSelect">Sort By</label>
+              <select id="sortSelect" class="select-input">
+                <option value="recommended">Recommended Order</option>
+                <option value="rating-desc">Reliability Rating (High → Low)</option>
+                <option value="price-asc">Starting Price (Low → High)</option>
+                <option value="price-desc">Starting Price (High → Low)</option>
+                <option value="name-asc">App Name (A → Z)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="toggle-pills" role="group" aria-label="Quick capability filters">
+            <button type="button" class="filter-pill" data-toggle="hasFree">Has Free Tier</button>
+            <button type="button" class="filter-pill" data-toggle="nestedSubtasks">Multi-Level Sub-Tasks</button>
+            <button type="button" class="filter-pill" data-toggle="strongMobile">Strong Mobile Parity</button>
+            <button type="button" class="filter-pill" data-toggle="strongOffline">Strong Offline Mode</button>
+            <button type="button" id="resetFiltersBtn" class="link-btn">Reset Filters</button>
+          </div>
+
+          <div class="results-meta">
+            <span id="resultsCount">Showing 20 of 20 apps</span>
+            <span class="hint-text">Tip: Click any app row to open full specifications, pros &amp; cons.</span>
+          </div>
+        </div>
+
+        <!-- Table View Container -->
+        <div id="tableView" class="table-wrapper">
+          <div class="table-scroll-hint" aria-hidden="true">Swipe horizontally to inspect all columns →</div>
+          <table class="comparison-table" id="comparisonTable">
+            <thead>
+              <tr>
+                <th class="col-compare" scope="col">Compare</th>
+                <th class="col-app sortable" scope="col" data-sort="name-asc">Web App</th>
+                <th class="col-rollover" scope="col">Rollover / Next-Day Mechanic</th>
+                <th class="col-subtasks" scope="col">Sub-Tasks</th>
+                <th class="col-categories" scope="col">Categories &amp; Organization</th>
+                <th class="col-platforms" scope="col">Laptop, Mobile &amp; Offline</th>
+                <th class="col-rating sortable" scope="col" data-sort="rating-desc">Score</th>
+                <th class="col-price sortable" scope="col" data-sort="price-asc">2026 Pricing</th>
+              </tr>
+            </thead>
+            <tbody id="tableBody">
+              <!-- Populated by app.js -->
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Card View Container -->
+        <div id="cardsView" class="cards-grid hidden">
+          <!-- Populated by app.js -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="empty-state hidden">
+          <h3>No apps match your current filters</h3>
+          <p>Try broadening your search query or clearing one of the capability toggles.</p>
+          <button type="button" id="emptyResetBtn" class="btn btn-primary">Clear All Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rollover Mechanics Taxonomy -->
+    <section id="taxonomy" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Key Insight</span>
+          <h2>Understanding the 4 Next-Day Rollover Models</h2>
+          <p>
+            One of the biggest surprises in modern task software is how differently apps treat unfinished work.
+            Choose the model that fits your psychology—silent rollover reduces friction, while 1-click triage prevents invisible backlog creep.
+          </p>
+        </div>
+
+        <div class="taxonomy-grid">
+          <article class="tax-card tax-auto">
+            <div class="tax-header">
+              <span class="badge badge-auto">Tier 1</span>
+              <h3>True Midnight Auto-Rollover</h3>
+            </div>
+            <p>Unfinished tasks silently move to tomorrow's list at midnight with zero manual effort. Some add a day counter or auto-archive safety net.</p>
+            <div class="tax-apps">
+              <span>Amazing Marvin</span>
+              <span>Sunsama</span>
+              <span>Twos</span>
+              <span>TeuxDeux</span>
+            </div>
+          </article>
+
+          <article class="tax-card tax-ai">
+            <div class="tax-header">
+              <span class="badge badge-ai">Tier 2</span>
+              <h3>AI Calendar Auto-Rescheduling</h3>
+            </div>
+            <p>Instead of moving text items between lists, an AI engine reshuffles unfinished time blocks into open slots on your calendar before deadlines.</p>
+            <div class="tax-apps">
+              <span>Motion</span>
+              <span>Reclaim.ai (Web-only)</span>
+            </div>
+          </article>
+
+          <article class="tax-card tax-prompt">
+            <div class="tax-header">
+              <span class="badge badge-prompt">Tier 3</span>
+              <h3>1-Click Postpone / Daily Prompt</h3>
+            </div>
+            <p>Overdue tasks stay pinned at the top of Today so nothing hides; one button or a quick morning review shifts everything to Today.</p>
+            <div class="tax-apps">
+              <span>TickTick</span>
+              <span>Todoist</span>
+              <span>Akiflow</span>
+              <span>Morgen</span>
+              <span>Super Productivity</span>
+              <span>Any.do</span>
+              <span>Remember The Milk</span>
+            </div>
+          </article>
+
+          <article class="tax-card tax-manual">
+            <div class="tax-header">
+              <span class="badge badge-manual">Tier 4</span>
+              <h3>Automation or Manual Only</h3>
+            </div>
+            <p>Requires paid workflow automations (e.g., ClickUp Rules, Zapier/n8n) or manual date editing to move overdue items forward.</p>
+            <div class="tax-apps">
+              <span>ClickUp</span>
+              <span>Notion</span>
+              <span>Asana</span>
+              <span>Superlist</span>
+              <span>Routine</span>
+              <span>ByDesign</span>
+              <span>Google Tasks</span>
+              <span>Vikunja</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notable Exclusions & Warnings -->
+    <section id="exclusions" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Buyer Beware</span>
+          <h2>Notable Exclusions &amp; Platform Warnings</h2>
+          <p>Popular task managers that frequently appear in top-10 lists but fail at least one of your core web, mobile, or longevity criteria.</p>
+        </div>
+        <div id="exclusionsGrid" class="exclusions-grid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>TaskAppIndex — 2026 Web App Research</strong>
+        <p class="footer-note">
+          Compiled via parallel multi-track evaluation of official documentation, platform parity, rollover mechanics, and 2025–2026 pricing tiers.
+          Prices reflect individual plans as of late 2026 and may vary by region or billing cycle.
+        </p>
+      </div>
+      <a href="#top" class="btn btn-secondary">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Sticky Side-by-Side Comparison Tray -->
+  <div id="compareTray" class="compare-tray hidden" role="region" aria-label="Selected apps for comparison">
+    <div class="compare-tray-inner">
+      <div class="compare-tray-items" id="compareTrayItems"></div>
+      <div class="compare-tray-actions">
+        <button type="button" id="openCompareModalBtn" class="btn btn-primary" disabled>Compare (0)</button>
+        <button type="button" id="clearCompareBtn" class="btn btn-ghost">Clear</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- App Detail Modal -->
+  <div id="detailModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+    <div class="modal-card modal-detail">
+      <div class="modal-header">
+        <div>
+          <div id="detailModalBadges" class="modal-badges"></div>
+          <h2 id="detailModalTitle">App Name</h2>
+        </div>
+        <button type="button" class="close-btn" data-close-modal="detailModal" aria-label="Close details">✕</button>
+      </div>
+      <div id="detailModalBody" class="modal-body">
+        <!-- Populated by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Side-by-Side Compare Modal -->
+  <div id="compareModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="compareModalTitle">
+    <div class="modal-card modal-wide">
+      <div class="modal-header">
+        <div>
+          <span class="section-kicker">Head-to-Head</span>
+          <h2 id="compareModalTitle">Side-by-Side Specification Comparison</h2>
+        </div>
+        <button type="button" class="close-btn" data-close-modal="compareModal" aria-label="Close comparison">✕</button>
+      </div>
+      <div id="compareModalBody" class="modal-body">
+        <!-- Populated by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
